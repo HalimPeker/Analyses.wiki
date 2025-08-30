@@ -12,4 +12,4 @@ If this retracement occurs during Asia Session, a long position could be conside
 
 However, if the retracement does not occur in Asia, but rather happens during the London Session, then a long trade setup may be valid during the New York Session, aiming for the same TP zone.
 
-<img width="2113" height="1349" alt="GBP:USD 25sep2" src="https://github.com/user-attachments/assets/c6eb7ae5-ec54-41ca-ac6a-2c2a5d36b050" />
+<img width="2164" height="1354" alt="GBPUSD 25sep2" src="https://github.com/user-attachments/assets/e9ecba39-a885-447c-b16d-184ab7c83e4d" />
