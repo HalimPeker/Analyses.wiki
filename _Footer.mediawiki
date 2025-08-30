@@ -1,1 +1,15 @@
-<img width="2113" height="1349" alt="GBP:USD 25sep2" src="https://github.com/user-attachments/assets/0bb51432-0f0f-4200-be71-889f52ff4ef2" />
+🗓️ Monday, September 2 – Market Outlook (Asia → London → New York)
+
+The overall market structure appears bullish.
+
+The imbalance zone left by previous liquidity, marked with the blue box, has been filled.
+
+We are currently observing a Market Maker Buy Model (MMBM), with price pushing towards the Buy Side Liquidity (BSL).
+
+During the Asia Session on September 2, price may retrace back toward the equilibrium (EQ) level of the most recent liquidity sweep.
+
+If this retracement occurs during Asia Session, a long position could be considered during the London Session, targeting the region I marked as TP (Take Profit).
+
+However, if the retracement does not occur in Asia, but rather happens during the London Session, then a long trade setup may be valid during the New York Session, aiming for the same TP zone.
+
+<img width="2113" height="1349" alt="GBP:USD 25sep2" src="https://github.com/user-attachments/assets/c6eb7ae5-ec54-41ca-ac6a-2c2a5d36b050" />
