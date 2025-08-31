@@ -52,3 +52,24 @@ and the support level at the Sell Side Liquidity (SSL) is broken to the downside
 ⚠️ Since this trade goes against the overall market direction, extra confirmation is advised.
 
 <img width="2168" height="1355" alt="NQsep1" src="https://github.com/user-attachments/assets/4e50a81a-514c-4f30-aa3a-b82a80f8a72f" />
+
+
+
+
+🗓️ S%P500 – Market Outlook
+
+As we know, NQ (Nasdaq) and S&P 500 are strongly correlated, and the macro market structure on S&P remains bullish overall.
+
+However, what gives this setup more conviction is that the higher highs on the higher time frame have been formed in a way that could be interpreted as bearish exhaustion.
+
+The S&P 500 has just printed a new All-Time High (ATH),
+
+and on the lower time frame, we’re now seeing a clear Market Structure Shift (MSS).
+
+This MSS signals that a potential short setup is forming.
+
+📍 Depending on where price is during the New York session, a short position could be taken toward the marked TP zone — provided confirmation is in place.
+
+⚠️ Given the bullish HTF bias, make sure to wait for lower time frame confirmation before entering.
+
+<img width="2167" height="1357" alt="SP 25sep1" src="https://github.com/user-attachments/assets/67196e9e-4157-4794-89c1-5db34830ef50" />
